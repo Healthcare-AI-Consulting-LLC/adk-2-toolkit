@@ -1,0 +1,85 @@
+{
+  "name": "adk-2-toolkit",
+  "owner": { "name": "Healthcare AI Consulting LLC" },
+  "metadata": {
+    "description": "Claude Code plugin marketplace for Google ADK 2.0 (Agent Development Kit). Covers agent scaffolding, multi-agent graph workflows, tools (MCP/OpenAPI/HITL), sessions with rewind, Gemini Live streaming, evaluation, deployment (Cloud Run/GKE/Vertex), and observability/safety.",
+    "version": "1.0.0",
+    "pluginRoot": "./plugins",
+    "homepage": "https://adk.dev/2.0/",
+    "repository": "https://github.com/google/adk-python"
+  },
+  "plugins": [
+    {
+      "name": "adk-agent-builder",
+      "source": "./plugins/adk-agent-builder",
+      "description": "Scaffold ADK 2.0 agents: LlmAgent, Sequential/Loop/Parallel workflow agents, custom agents, no-code agent config, multi-model routing.",
+      "version": "1.0.0",
+      "category": "ai-agents",
+      "tags": ["adk", "google-adk", "llm-agent", "workflow-agent", "agent-config"],
+      "keywords": ["agent", "scaffold", "gemini", "claude", "gemma", "litellm"]
+    },
+    {
+      "name": "adk-multi-agent",
+      "source": "./plugins/adk-multi-agent",
+      "description": "Multi-agent orchestration in ADK 2.0: coordinator+subagent, A2A protocol, graph workflows, dynamic branching loops.",
+      "version": "1.0.0",
+      "category": "ai-agents",
+      "tags": ["adk", "multi-agent", "a2a", "graph-workflow", "coordinator"],
+      "keywords": ["orchestration", "subagent", "agent-to-agent", "collaborative"]
+    },
+    {
+      "name": "adk-tools",
+      "source": "./plugins/adk-tools",
+      "description": "Author and integrate ADK 2.0 tools: function tools, MCP tools, OpenAPI tools, human-in-the-loop tool confirmation, Google Search grounding.",
+      "version": "1.0.0",
+      "category": "ai-agents",
+      "tags": ["adk", "tools", "mcp", "openapi", "hitl", "grounding"],
+      "keywords": ["function-tool", "tool-confirmation", "rest-api", "search"]
+    },
+    {
+      "name": "adk-sessions-memory",
+      "source": "./plugins/adk-sessions-memory",
+      "description": "ADK 2.0 sessions and memory: rewind to checkpoints, migrate sessions, context cache/compression, artifact handling.",
+      "version": "1.0.0",
+      "category": "ai-agents",
+      "tags": ["adk", "sessions", "memory", "rewind", "context-cache"],
+      "keywords": ["state", "checkpoint", "artifacts", "compression"]
+    },
+    {
+      "name": "adk-streaming",
+      "source": "./plugins/adk-streaming",
+      "description": "Gemini Live API streaming agents in ADK 2.0: bootstrap, audio, vision, bidirectional tool streaming.",
+      "version": "1.0.0",
+      "category": "ai-agents",
+      "tags": ["adk", "streaming", "gemini-live", "audio", "vision"],
+      "keywords": ["realtime", "live-api", "multimodal", "websocket"]
+    },
+    {
+      "name": "adk-evaluation",
+      "source": "./plugins/adk-evaluation",
+      "description": "Evaluate and optimize ADK 2.0 agents: eval set generation, custom metrics, user simulation, environment simulation, optimization loops.",
+      "version": "1.0.0",
+      "category": "ai-agents",
+      "tags": ["adk", "evaluation", "eval", "simulation", "optimization"],
+      "keywords": ["test", "metrics", "benchmark", "agent-quality"]
+    },
+    {
+      "name": "adk-deployment",
+      "source": "./plugins/adk-deployment",
+      "description": "Deploy ADK 2.0 agents: adk web debug UI, Cloud Run, GKE, Vertex Agent Engine, runtime configuration.",
+      "version": "1.0.0",
+      "category": "ai-agents",
+      "tags": ["adk", "deployment", "cloud-run", "gke", "vertex", "agent-engine"],
+      "keywords": ["deploy", "production", "runtime", "kubernetes"]
+    },
+    {
+      "name": "adk-observability-safety",
+      "source": "./plugins/adk-observability-safety",
+      "description": "Observability and safety for ADK 2.0 agents: logging callbacks, tool monitoring, safety policies, auth framework.",
+      "version": "1.0.0",
+      "category": "ai-agents",
+      "tags": ["adk", "observability", "safety", "auth", "logging"],
+      "keywords": ["monitoring", "callbacks", "guardrails", "security"]
+    }
+  ]
+}

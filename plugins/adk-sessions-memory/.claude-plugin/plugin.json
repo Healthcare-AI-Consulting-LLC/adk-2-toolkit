@@ -1,0 +1,7 @@
+{
+  "name": "adk-sessions-memory",
+  "version": "1.0.0",
+  "description": "ADK 2.0 sessions and memory: rewind to checkpoints, migrate sessions, context cache/compression, artifact handling.",
+  "author": { "name": "Healthcare AI Consulting LLC" },
+  "keywords": ["adk", "sessions", "memory", "rewind", "context-cache", "artifacts"]
+}

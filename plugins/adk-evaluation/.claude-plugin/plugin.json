@@ -1,0 +1,7 @@
+{
+  "name": "adk-evaluation",
+  "version": "1.0.0",
+  "description": "Evaluate and optimize ADK 2.0 agents: eval set generation, custom metrics, user simulation, environment simulation, optimization loops.",
+  "author": { "name": "Healthcare AI Consulting LLC" },
+  "keywords": ["adk", "evaluation", "eval", "simulation", "optimization", "metrics"]
+}

@@ -1,0 +1,7 @@
+{
+  "name": "adk-agent-builder",
+  "version": "1.0.0",
+  "description": "Scaffold ADK 2.0 agents: LlmAgent, Sequential/Loop/Parallel workflow agents, custom agents, no-code agent config, multi-model routing.",
+  "author": { "name": "Healthcare AI Consulting LLC" },
+  "keywords": ["adk", "google-adk", "llm-agent", "workflow-agent", "agent-config", "gemini", "claude"]
+}

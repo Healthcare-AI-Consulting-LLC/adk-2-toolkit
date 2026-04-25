@@ -1,0 +1,7 @@
+{
+  "name": "adk-observability-safety",
+  "version": "1.0.0",
+  "description": "Observability and safety for ADK 2.0 agents: logging callbacks, tool monitoring, safety policies, auth framework.",
+  "author": { "name": "Healthcare AI Consulting LLC" },
+  "keywords": ["adk", "observability", "safety", "auth", "logging", "callbacks"]
+}

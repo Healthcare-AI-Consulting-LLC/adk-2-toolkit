@@ -1,0 +1,7 @@
+{
+  "name": "adk-streaming",
+  "version": "1.0.0",
+  "description": "Gemini Live API streaming agents in ADK 2.0: bootstrap, audio, vision, bidirectional tool streaming.",
+  "author": { "name": "Healthcare AI Consulting LLC" },
+  "keywords": ["adk", "streaming", "gemini-live", "audio", "vision", "realtime"]
+}

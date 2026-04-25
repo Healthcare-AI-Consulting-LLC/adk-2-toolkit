@@ -1,0 +1,7 @@
+{
+  "name": "adk-deployment",
+  "version": "1.0.0",
+  "description": "Deploy ADK 2.0 agents: adk web debug UI, Cloud Run, GKE, Vertex Agent Engine, runtime configuration.",
+  "author": { "name": "Healthcare AI Consulting LLC" },
+  "keywords": ["adk", "deployment", "cloud-run", "gke", "vertex", "agent-engine"]
+}

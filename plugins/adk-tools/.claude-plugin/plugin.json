@@ -1,0 +1,7 @@
+{
+  "name": "adk-tools",
+  "version": "1.0.0",
+  "description": "Author and integrate ADK 2.0 tools: function tools, MCP tools, OpenAPI tools, human-in-the-loop tool confirmation, Google Search grounding.",
+  "author": { "name": "Healthcare AI Consulting LLC" },
+  "keywords": ["adk", "tools", "mcp", "openapi", "hitl", "grounding", "function-tool"]
+}

@@ -1,0 +1,7 @@
+{
+  "name": "adk-multi-agent",
+  "version": "1.0.0",
+  "description": "Multi-agent orchestration in ADK 2.0: coordinator+subagent, A2A protocol, graph workflows, dynamic branching loops.",
+  "author": { "name": "Healthcare AI Consulting LLC" },
+  "keywords": ["adk", "multi-agent", "a2a", "graph-workflow", "coordinator", "subagent"]
+}
